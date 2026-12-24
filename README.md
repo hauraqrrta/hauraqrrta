@@ -1,9 +1,11 @@
 <h1 align="center">Hi, I'm Haura 👋</h1>
 <p align="center">
-  <b>IoT &amp; Web Developer</b> — I build connected devices with ESP32 and the web dashboards that control them.
+  <b>Full-Stack, Web &amp; Mobile Developer</b> — I build web and mobile apps end to end, from the UI to the API and the data behind it.
 </p>
 
 <p align="center">
+  <a href="https://www.linkedin.com/in/hauraqurrata/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:hauraayunina@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white" alt="Email"></a>
   <a href="https://smartmosspanel.vercel.app"><img src="https://img.shields.io/badge/Live%20Demo-SmartMoss-2EA44F?style=flat&logo=vercel&logoColor=white" alt="Live demo"></a>
 </p>
 
@@ -11,9 +13,11 @@
 
 ### About me
 
-- 🌱 Built **SmartMoss**, an end-to-end IoT system: ESP32 firmware → REST API → real-time web dashboard
-- 🔧 Comfortable across the stack: microcontrollers & sensors, JavaScript/TypeScript front-ends, serverless APIs, Firebase
-- 🎯 Open to opportunities in **IoT, embedded and web development**
+- 🎓 Student at **Universitas Pendidikan Indonesia**
+- 🌱 Built **SmartMoss** end to end: a Next.js dashboard and serverless API on Vercel, Firebase for data, and ESP32 firmware for the device
+- 📱 Build mobile apps with **React Native (Expo)** and web apps with **React, Next.js and TypeScript**
+- 🎯 Looking for roles as a **Web Developer, Full-Stack Developer or Mobile App Developer**
+- 📫 Reach me at **hauraayunina@gmail.com** or on [LinkedIn](https://www.linkedin.com/in/hauraqurrata/)
 
 ### Tech stack
 
