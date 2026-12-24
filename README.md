@@ -13,9 +13,10 @@
 
 ### About me
 
-- 🎓 Student at **Universitas Pendidikan Indonesia**
+- 🎓 **Computer Science Education** (Pendidikan Ilmu Komputer) student at **Universitas Pendidikan Indonesia**
 - 🌱 Built **SmartMoss** end to end: a Next.js dashboard and serverless API on Vercel, Firebase for data, and ESP32 firmware for the device
 - 📱 Build mobile apps with **React Native (Expo)** and web apps with **React, Next.js and TypeScript**
+- 💡 Interested in **IoT** and **EdTech**: I like building tools that connect the physical world to software, and my education background makes me care about technology that helps people learn
 - 🎯 Looking for roles as a **Web Developer, Full-Stack Developer or Mobile App Developer**
 - 📫 Reach me at **hauraayunina@gmail.com** or on [LinkedIn](https://www.linkedin.com/in/hauraqurrata/)
 
